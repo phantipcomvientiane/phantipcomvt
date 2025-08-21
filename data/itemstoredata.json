@@ -1,0 +1,144 @@
+[
+    {
+        "category": "Headset",
+        "items": [
+            {
+                "id": "pantiphs001",
+                "brand": "AULA",
+                "model": "Moutain S505",
+                "price": "343000",
+                "stock": "1",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantiphs002",
+                "brand": "Fantech",
+                "model": "Twister HG27",
+                "price": "413000",
+                "stock": "1",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantiphs003",
+                "brand": "Signo",
+                "model": "Mixer H829",
+                "price": "413000",
+                "stock": "1",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantiphs004",
+                "brand": "OKER",
+                "model": "X99 Gaming",
+                "price": "224000",
+                "stock": "2",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantiphs005",
+                "brand": "Signo",
+                "model": "Immortal HP825",
+                "price": "364000",
+                "stock": "1",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantiphs006",
+                "brand": "Lenovo",
+                "model": "Lecco HT401",
+                "price": "252000",
+                "stock": "1",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantiphs007",
+                "brand": "NUBWO",
+                "model": "X98 Gaming",
+                "price": "315000",
+                "stock": "1",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantiphs008",
+                "brand": "AULA",
+                "model": "Moutain S605",
+                "price": "294000",
+                "stock": "1",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            }
+        ]
+    },
+    {
+        "category": "ThermalConductivity",
+        "items": [
+            {
+                "id": "pantipsilicon001",
+                "brand": "COLD COOL",
+                "model": "CL-08",
+                "weight": "1g",
+                "color": "Grey",
+                "temp": "10.5W/m-K",
+                "price": "70000",
+                "stock": "1",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantipsilicon002",
+                "brand": "ID-COOLING",
+                "model": "FROST X25",
+                "weight": "2g",
+                "color": "Grey",
+                "temp": "10.5W/m-K",
+                "price": "189000",
+                "stock": "3",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantipsilicon003",
+                "brand": "ID-COOLING",
+                "model": "FROST X05",
+                "weight": "2g",
+                "color": "Grey",
+                "temp": "6.5W/m-K",
+                "price": "154000",
+                "stock": "0",
+                "sale": "2",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantipsilicon004",
+                "brand": "Cooler Master",
+                "model": "HTK-002-U1",
+                "weight": "-",
+                "color": "White",
+                "temp": "-",
+                "price": "91000",
+                "stock": "2",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            },
+            {
+                "id": "pantipsilicon005",
+                "brand": "Cooler Master",
+                "model": "IC-Value V1",
+                "weight": "-",
+                "color": "White",
+                "temp": ">1.85W/m-K",
+                "price": "98000",
+                "stock": "2",
+                "sale": "0",
+                "adddate": "20/8/2025"
+            }
+        ]
+    }
+]
